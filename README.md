@@ -125,7 +125,7 @@ Advanced language detection with model selection and confidence scoring.
 ```python
 {
     "url": "https://example.com",
-    "detected_language": "en",
+    "detected_language": [{'lang': 'en', 'score': 0.7722454071044922}],
     "content_excerpt": "Hello World..."
 }
 ```
